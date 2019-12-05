@@ -19,7 +19,7 @@ My logical flow was like this?
 4. Based on step 2 and 3 what kind of association mapping we can use to do ORM. 
 5. How to annotate the domain models based on step 4?
 
-<table>
+<table width="100%">
 <tr>
 <th>#</th>
 <th>Identified association from the diagram
