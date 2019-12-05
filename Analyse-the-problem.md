@@ -24,13 +24,13 @@ My logical flow was like this?
 <th>#</th>
 <th>Suspect</th>
 <th>Join type</th>
-<th>Logical meaning of the association?</th>
+<th>Joined by</th>
 <th>What kind of relation it mean?</th>
 </tr>
 <tr>
 <td>1</td>
 <td>category_items</td>
-<td>Join Table</td>
+<td>Table</td>
 <td>Item has **Many **Categories
 Categories has **Many **Items
 </td>
