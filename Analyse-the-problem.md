@@ -14,9 +14,9 @@ Now let's analyze each association. Using the given diagram.
 
 My logical flow was like this?
 1. Choose the identified association. /Thing to tackle/
-2. Are the associated tables are joined by table or column?
-3. Logical meaning of the association in terms of cardinality.
-4. Based on step 2 and 3 what kind of association mapping we can use to do ORM. 
+2. Are the associated tables are joined by a table or column?
+3. The logical meaning of the association in terms of cardinality.
+4. Based on the step 2 and 3 what kind of association mapping we can use to do ORM. 
 5. How to annotate the domain models based on step 4?
 
 <table width="100%">
@@ -33,8 +33,8 @@ Which means join column or join table?</th>
 <td>1</td>
 <td>category_items</td>
 <td>Join Table</td>
-<td>Item has **many **Categories
-Categories has **many **Items
+<td>Item has **Many **Categories
+Categories has **Many **Items
 </td>
 <td>ManyToMany 
 Table</td>
@@ -43,8 +43,8 @@ Table</td>
 <td>2</td>
 <td>comment_items</td>
 <td>Table</td>
-<td>Many comments have One Item
-One Item has many Comments
+<td>**Many **comments have **One **Item
+**One **Item has **Many **Comments
 </td>
 <td>ManyToOne & OneToMany  Join Table
 </td>
@@ -54,8 +54,8 @@ One Item has many Comments
 <td>Comment.user_USER_ID
 </td>
 <td>Column</td>
-<td>One User has Many Comments
-Many Comments belong to One User
+<td>**One **User has **Many **Comments
+**Many **Comments belong to **One **User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
@@ -65,8 +65,8 @@ Join Column
 <td>4</td>
 <td>Address.user_id</td>
 <td>Column</td>
-<td>One User has Many Address
-Many Address belong to One User
+<td>**One** User has **Many **Address
+**Many **Address belong to **One **User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
@@ -76,8 +76,8 @@ Join Column
 <td>5</td>
 <td>Item.user_id</td>
 <td>Column</td>
-<td>One User has Many Item
-Many Item belong to One User
+<td>**One **User has **Many **Item
+**Many **Item belong to **One **User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
