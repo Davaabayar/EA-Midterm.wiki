@@ -1,6 +1,6 @@
 Welcome to the EA-Midterm wiki!
 
-First, let’s identify the associations between the tables from the diagram.
+To solve this problem first, Let’s identify the associations between the tables from the diagram.
 
 <img src="https://github.com/Davaabayar/EA-Midterm/blob/master/Task1.PNG"/>
 
