@@ -23,16 +23,16 @@ My logical flow was like this?
 <tr>
 <th>#</th>
 <th>Suspect</th>
-<th>Join type</th>
-<th>Joined by</th>
+<th>Joined by?</th>
+<th>The logical meaning of the association in terms of cardinality.</th>
 <th>What kind of relation it mean?</th>
 </tr>
 <tr>
 <td>1</td>
 <td>category_items</td>
 <td>Table</td>
-<td>Item has **Many **Categories
-Categories has **Many **Items
+<td>Item has MANY Categories
+Categories has MANY Items
 </td>
 <td>ManyToMany 
 Table</td>
@@ -41,8 +41,8 @@ Table</td>
 <td>2</td>
 <td>comment_items</td>
 <td>Table</td>
-<td>**Many **comments have **One **Item
-**One **Item has **Many **Comments
+<td>MANY comments have ONE Item
+ONE Item has MANY Comments
 </td>
 <td>ManyToOne & OneToMany  Join Table
 </td>
@@ -52,8 +52,8 @@ Table</td>
 <td>Comment.user_USER_ID
 </td>
 <td>Column</td>
-<td>**One **User has **Many **Comments
-**Many **Comments belong to **One **User
+<td>ONE User has MANY Comments
+MANY Comments belong to ONE User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
@@ -63,8 +63,8 @@ Join Column
 <td>4</td>
 <td>Address.user_id</td>
 <td>Column</td>
-<td>**One** User has **Many **Address
-**Many **Address belong to **One **User
+<td>ONE User has MANY Address
+MANY Address belong to ONE User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
@@ -74,8 +74,8 @@ Join Column
 <td>5</td>
 <td>Item.user_id</td>
 <td>Column</td>
-<td>**One **User has **Many **Item
-**Many **Item belong to **One **User
+<td>ONE User has MANY Item
+MANY Item belong to ONE User
 </td>
 <td>OneToMany & ManyToOne
 Join Column
