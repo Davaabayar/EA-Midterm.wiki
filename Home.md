@@ -7,7 +7,7 @@ To solve this problem first, Let’s identify the associations between the table
 There are 5 associations in this diagram.
 ! Association between users and item tables is blurred for some reason but it’s there because there is **user_id **field in the item table. As shown in the diagram. Associations are identified in the following image.
 
-![Associations](https://raw.githubusercontent.com/Davaabayar/EA-Midterm/master/Task1-associations.png)
+![Associations](https://github.com/Davaabayar/EA-Midterm/blob/master/Task1-associations2.png)
 
 Now let's analyze each association. Using the given diagram.
 ![](https://github.com/Davaabayar/EA-Midterm/blob/master/ERD.PNG)
