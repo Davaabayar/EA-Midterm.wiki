@@ -22,10 +22,8 @@ My logical flow was like this?
 <table width="100%">
 <tr>
 <th>#</th>
-<th>Identified association from the diagram
-or interesting part of the diagram.</th>
-<th>Is tables joined by table or column?
-Which means join column or join table?</th>
+<th>Suspect</th>
+<th>Join type</th>
 <th>Logical meaning of the association?</th>
 <th>What kind of relation it mean?</th>
 </tr>
