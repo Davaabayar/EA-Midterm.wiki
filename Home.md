@@ -5,27 +5,27 @@ To solve this problem first, Let’s identify the associations between the table
 <img src="https://github.com/Davaabayar/EA-Midterm/blob/master/Task1.PNG"/>
 
 There are 5 associations in this diagram.
-! Association between users and item tables is blurred for some reason but it’s there because there is **user_id **field in the item table. As shown in the diagram. Associations are identified in the following image.
+! Association between users and item tables is blurred for some reason but it’s there because there is **user_id **field in the item table. As shown in the diagram. Associations are identified in the following image:
 
 ![Associations](https://github.com/Davaabayar/EA-Midterm/blob/master/Task1-associations2.png)
 
-Now let's analyze each association. Using the given diagram.
+Now let's analyze each association using the given diagram:
 ![](https://github.com/Davaabayar/EA-Midterm/blob/master/ERD.PNG)
 
-My logical flow was like this?
-1. Choose the identified association. /Thing to tackle/
-2. Are the associated tables are joined by a table or column?
-3. The logical meaning of the association in terms of cardinality.
-4. Based on the step 2 and 3 what kind of association mapping we can use to do ORM. 
-5. How to annotate the domain models based on step 4?
+My logical flow was like this:
+1. Choose the identified association. (Thing to tackle)
+2. Are the associated tables joined by a table or a column?
+3. The logical meaning of the association conveyed in terms of cardinality.
+4. Based on steps 2 and 3, what kind of association mapping we can use to do ORM. 
+5. Based on step 4 how do we annotate the domain models?
 
 <table width="100%">
 <tr>
 <th>#</th>
 <th>Suspect</th>
 <th>Joined by?</th>
-<th>The logical meaning of the association in terms of cardinality.</th>
-<th>What kind of relation it mean?</th>
+<th>Association in terms of cardinality</th>
+<th>Kind of relation</th>
 </tr>
 <tr>
 <td>1</td>
